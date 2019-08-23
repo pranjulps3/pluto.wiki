@@ -30,6 +30,7 @@ Stream processor sub-module intends to provide a structure for PLUTO streams whe
 - Stream generation
 - Stream consumption
 - Stream processing (Encryption, Decryption, Encoding, Decoding etc)
+
 There are a lot of things left to figure out like and a lot of the terms might not make sense later when implementing the same. This is still an unexplored part about which, at the time of writing this, I don't have any idea of. 
 
 ## Considerations
