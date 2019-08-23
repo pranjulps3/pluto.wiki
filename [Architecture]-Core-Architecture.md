@@ -16,6 +16,7 @@ Connector will take care of establishing connection with device(s) and providing
 - key exchange 
 - auto-connecting
 - connections discovery 
+
 The architecture for this is further discussed on [Possible Device Discovery Architectures](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Possible-Device-Discovery-Architectures) wiki. 
 
 ## Messages
