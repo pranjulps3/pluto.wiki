@@ -13,11 +13,13 @@ So accordingly the core module is divided into 3 sub-modules for the above three
 
 ## Connector
 Connector will take care of establishing connection with device(s) and providing a secure channel for communication. This sub-module will provide
-- key exchange 
-- auto-connecting
-- connections discovery 
+- Key exchange
+- Auto-connecting
+- ~~Connections discovery~~ 
 
-The architecture for this is further discussed on [Possible Device Discovery Architectures](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Possible-Device-Discovery-Architectures) wiki. 
+The architecture for this is further discussed on ~~[Possible Device Discovery Architectures](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Possible-Device-Discovery-Architectures)~~ [Connector Architecture](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Connector-Architecture) wiki. 
+
+**NOTE: The [Possible Device Discovery Architectures](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Possible-Device-Discovery-Architectures) is replaced by a more sophisticated connection mechanism which is talked about in [this wiki.](https://github.com/pranjulps3/pluto/wiki/%5BArchitecture%5D-Connector-Architecture)**
 
 ## Messages
 Messages sub-module will provide message passing between devices for communication and action requests. This sub-module will primarily provide development abstractions for
